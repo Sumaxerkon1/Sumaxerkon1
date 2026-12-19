@@ -1,37 +1,46 @@
-# Software Architect & Systems Developer
-**Full-Stack Engineering | Clean Architecture & Performance**
+<h1 align="center">Hi, I'm Konstantinos Karagiannis</h1>
+<h3 align="center">Full Stack Developer based in Greece</h3>
 
-Designing and building high-performance, scalable web platforms and low-level software systems based in Greece.  
-Focusing on robust database design, system optimization, and AI-augmented workflows.
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Sumaxerkon1&label=Profile%20views&color=0e75b6&style=plastic" alt="Sumaxerkon1" />
+</p>
 
----
+<p align="left">
+  <img src="https://api.iconify.design/lucide/terminal.svg?color=%233b82f6" width="16" height="16" />&nbsp; Building across web apps, backend systems &amp; infrastructure<br />
+  <img src="https://api.iconify.design/lucide/wrench.svg?color=%233b82f6" width="16" height="16" />&nbsp; Currently working on something pretty cool<br />
+  <img src="https://api.iconify.design/lucide/shield-check.svg?color=%233b82f6" width="16" height="16" />&nbsp; Learning how to manage complex full-stack systems as a solo dev, alongside cybersecurity<br />
+  <img src="https://api.iconify.design/lucide/users.svg?color=%233b82f6" width="16" height="16" />&nbsp; Always down to connect, bounce ideas around, and share knowledge with fellow developers<br />
+  <img src="https://api.iconify.design/lucide/message-square.svg?color=%233b82f6" width="16" height="16" />&nbsp; Ask me anything about computers — always excited to talk tech, share ideas, and learn together<br />
+  <img src="https://api.iconify.design/lucide/sparkles.svg?color=%233b82f6" width="16" height="16" />&nbsp; Fun fact: Every new topic starts as pure mental chaos for me, and somehow always ends with "yeah, that was totally worth learning"
+</p>
 
-### Core Focus & Engineering Principles
-* **Architecture & Scalability:** Designing clean, maintainable, and scalable software architectures.
-* **Systems & Full-Stack:** Developing low-level software in C/C++ alongside modern web platforms.
-* **AI-Augmented Engineering:** Leveraging state-of-the-art AI tooling to accelerate production-ready software development.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
+  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
+  <a href="https://grafana.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
+  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
+  <a href="https://www.nginx.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/></a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
+  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
+  <a href="https://redis.io" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/></a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
+  <a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/sublimetext/FF9800" alt="sublime-text" width="40" height="40"/></a>
+</p>
 
----
+<br />
 
-### Tech Stack & Tools
-
-| Category | Stack |
-| :--- | :--- |
-| **Languages & Systems** | ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=c-sharp&logoColor=white) ![C](https://img.shields.io/badge/C-%23A8B9CC.svg?style=flat-square&logo=c&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black) |
-| **Web & Databases** | ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) |
-| **Environment & AI** | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Google AI](https://img.shields.io/badge/Google_AI-4285F4?style=flat-square&logo=google&logoColor=white) |
-
----
-
-### Contribution Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sumaxerkon1/Sumaxerkon1/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sumaxerkon1/Sumaxerkon1/output/github-contribution-grid-snake.svg">
-  <img alt="Snake Animation" src="https://raw.githubusercontent.com/Sumaxerkon1/Sumaxerkon1/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-### Connect & Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kkarag/)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sumaxerkon1&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Sumaxerkon1&theme=default" />
+    <img src="https://streak-stats.demolab.com?user=Sumaxerkon1&theme=default" alt="Sumaxerkon1" />
+  </picture>
+</p>
