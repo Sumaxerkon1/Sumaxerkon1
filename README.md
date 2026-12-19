@@ -10,7 +10,7 @@
   <img src="https://api.iconify.design/lucide/wrench.svg?color=%233b82f6" width="16" height="16" />&nbsp; Currently working on something pretty cool<br />
   <img src="https://api.iconify.design/lucide/shield-check.svg?color=%233b82f6" width="16" height="16" />&nbsp; Learning how to manage complex full-stack systems as a solo dev, alongside cybersecurity<br />
   <img src="https://api.iconify.design/lucide/users.svg?color=%233b82f6" width="16" height="16" />&nbsp; Always down to connect, bounce ideas around, and share knowledge with fellow developers<br />
-  <img src="https://api.iconify.design/lucide/message-square.svg?color=%233b82f6" width="16" height="16" />&nbsp; Ask me anything about computers — always excited to talk tech, share ideas, and learn together<br />
+  <img src="https://api.iconify.design/lucide/message-square.svg?color=%233b82f6" width="16" height="16" />&nbsp; Ask me anything about computers - always excited to talk tech, share ideas, and learn together<br />
   <img src="https://api.iconify.design/lucide/sparkles.svg?color=%233b82f6" width="16" height="16" />&nbsp; Fun fact: Every new topic starts as pure mental chaos for me, and somehow always ends with "yeah, that was totally worth learning"
 </p>
 
